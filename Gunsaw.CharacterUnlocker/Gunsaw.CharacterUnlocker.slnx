@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Gunsaw.CharacterUnlocker.csproj" />
+  <Project Path="..\Gunsaw.ModApi\Gunsaw.ModApi.csproj" />
+</Solution>

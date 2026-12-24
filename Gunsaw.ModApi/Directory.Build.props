@@ -1,0 +1,9 @@
+<Project>
+    <PropertyGroup>
+        <GameDir>C:\gunsaw-demo-win</GameDir>
+        <BepInExDir>$(GameDir)\BepInEx</BepInExDir>
+        <BepInExCoreDir>$(BepInExDir)\core</BepInExCoreDir>
+        <ManagedDir>$(GameDir)\Gunsaw_Data\Managed</ManagedDir>
+        <PluginDirName>Gunsaw.ModApi</PluginDirName>
+    </PropertyGroup>
+</Project>
